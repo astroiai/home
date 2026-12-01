@@ -1,6 +1,6 @@
 {
   "access_modality": "api",
-  "allocatedBytes": 61005528,
+  "allocatedBytes": 52587144,
   "filtered": "true",
   "response": {
     "docs": [
@@ -204,6 +204,50 @@
       },
       {
         "author": [
+          "Condò, Pierpaolo",
+          "Venturi, Giacomo",
+          "Parlanti, Eleonora",
+          "Berton, Marco",
+          "Congiu, Enrico",
+          "Tortosa, Alessia",
+          "Carniani, Stefano",
+          "Tombesi, Francesco",
+          "Zana, Tommaso",
+          "Ricci, Claudio",
+          "Treister, Ezequiel",
+          "Ho, Luis C.",
+          "Piconcelli, Enrico",
+          "Coloma Puga, Miguel",
+          "Järvelä, Emilia",
+          "Crepaldi, Luca",
+          "Vietri, Amelia",
+          "Dalla Barba, Benedetta"
+        ],
+        "bibcode": "2026A&A...715A.240C",
+        "doi": [
+          "10.1051/0004-6361/202660868",
+          "10.48550/arXiv.2609.04317"
+        ],
+        "identifier": [
+          "2026A&A...715A.240C",
+          "10.1051/0004-6361/202660868",
+          "arXiv:2609.04317",
+          "2026arXiv260904317C",
+          "10.48550/arXiv.2609.04317"
+        ],
+        "page": [
+          "A240"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "publisher": "EDP",
+        "title": [
+          "Super-Eddington accretion and early-stage feedback in Ton S180"
+        ],
+        "volume": "715",
+        "year": "2026"
+      },
+      {
+        "author": [
           "Zhao, Guoying",
           "Cao, Duo-Le",
           "Shen, Rong-Feng",
@@ -320,89 +364,6 @@
       },
       {
         "author": [
-          "Peca, Alessandro",
-          "Koss, Michael J.",
-          "Serafinelli, Roberto",
-          "Urry, C. Megan",
-          "Ricci, Claudio",
-          "Fukumura, Keigo",
-          "Gaspari, Massimo",
-          "Kammoun, Elias",
-          "Tortosa, Alessia",
-          "Cerini, Giulia",
-          "Boorman, Peter G.",
-          "Mushotzky, Richard",
-          "D'Amato, Quirino"
-        ],
-        "bibcode": "2026ApJ..1011...25P",
-        "doi": [
-          "10.3847/1538-4357/aea573",
-          "10.48550/arXiv.2609.03019"
-        ],
-        "identifier": [
-          "2026ApJ..1011...25P",
-          "10.3847/1538-4357/aea573",
-          "2026arXiv260903019P",
-          "10.48550/arXiv.2609.03019",
-          "arXiv:2609.03019"
-        ],
-        "page": [
-          "25"
-        ],
-        "pub": "The Astrophysical Journal",
-        "publisher": "IOP",
-        "title": [
-          "Multiepoch Detection of an Ultrafast Inflow in ESP 39607: Evidence for an Accretion Cascade"
-        ],
-        "volume": "1011",
-        "year": "2026"
-      },
-      {
-        "author": [
-          "Condò, Pierpaolo",
-          "Venturi, Giacomo",
-          "Parlanti, Eleonora",
-          "Berton, Marco",
-          "Congiu, Enrico",
-          "Tortosa, Alessia",
-          "Carniani, Stefano",
-          "Tombesi, Francesco",
-          "Zana, Tommaso",
-          "Ricci, Claudio",
-          "Treister, Ezequiel",
-          "Ho, Luis C.",
-          "Piconcelli, Enrico",
-          "Coloma Puga, Miguel",
-          "Järvelä, Emilia",
-          "Crepaldi, Luca",
-          "Vietri, Amelia",
-          "Dalla Barba, Benedetta"
-        ],
-        "bibcode": "2026A&A...715A.240C",
-        "doi": [
-          "10.1051/0004-6361/202660868",
-          "10.48550/arXiv.2609.04317"
-        ],
-        "identifier": [
-          "2026A&A...715A.240C",
-          "10.1051/0004-6361/202660868",
-          "arXiv:2609.04317",
-          "2026arXiv260904317C",
-          "10.48550/arXiv.2609.04317"
-        ],
-        "page": [
-          "A240"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "publisher": "EDP",
-        "title": [
-          "Super-Eddington accretion and early-stage feedback in Ton S180"
-        ],
-        "volume": "715",
-        "year": "2026"
-      },
-      {
-        "author": [
           "Kiviaho, Wilma",
           "Kervella, Pierre",
           "Juvela, Mika",
@@ -453,6 +414,45 @@
       },
       {
         "author": [
+          "Peca, Alessandro",
+          "Koss, Michael J.",
+          "Serafinelli, Roberto",
+          "Urry, C. Megan",
+          "Ricci, Claudio",
+          "Fukumura, Keigo",
+          "Gaspari, Massimo",
+          "Kammoun, Elias",
+          "Tortosa, Alessia",
+          "Cerini, Giulia",
+          "Boorman, Peter G.",
+          "Mushotzky, Richard",
+          "D'Amato, Quirino"
+        ],
+        "bibcode": "2026ApJ..1011...25P",
+        "doi": [
+          "10.3847/1538-4357/aea573",
+          "10.48550/arXiv.2609.03019"
+        ],
+        "identifier": [
+          "2026ApJ..1011...25P",
+          "10.3847/1538-4357/aea573",
+          "2026arXiv260903019P",
+          "10.48550/arXiv.2609.03019",
+          "arXiv:2609.03019"
+        ],
+        "page": [
+          "25"
+        ],
+        "pub": "The Astrophysical Journal",
+        "publisher": "IOP",
+        "title": [
+          "Multiepoch Detection of an Ultrafast Inflow in ESP 39607: Evidence for an Accretion Cascade"
+        ],
+        "volume": "1011",
+        "year": "2026"
+      },
+      {
+        "author": [
           "Zou, Fan",
           "Brandt, W. N.",
           "Gallo, Elena",
@@ -488,6 +488,72 @@
         "title": [
           "Pushing Variability Searches to Extreme Dwarf Galaxies with the Vera C. Rubin Observatory Data Preview 2"
         ],
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Chen, T.-W.",
+          "Brennan, S. J.",
+          "Wesson, R.",
+          "Fraser, M.",
+          "Schweyer, T.",
+          "Inserra, C.",
+          "Schulze, S.",
+          "Nicholl, M.",
+          "Anderson, J. P.",
+          "Hsiao, E. Y.",
+          "Jerkstrand, A.",
+          "Kankare, E.",
+          "Kool, E. C.",
+          "Kravtsov, T.",
+          "Kuncarayakti, H.",
+          "Leloudas, G.",
+          "Li, C.-J.",
+          "Matsuura, M.",
+          "Pursiainen, M.",
+          "Roy, R.",
+          "Ruiter, A. J.",
+          "Schady, P.",
+          "Seitenzahl, I. R.",
+          "Sollerman, J.",
+          "Tartaglia, L.",
+          "Wang, L.",
+          "Yates, R. M.",
+          "Yang, S.",
+          "Baade, D.",
+          "Carini, R.",
+          "Gal-Yam, A.",
+          "Galbany, L.",
+          "González-Gaitán, S.",
+          "Gromadzki, M.",
+          "Gutiérrez, C. P.",
+          "Kotak, R.",
+          "Maguire, K.",
+          "Mazzali, P. A.",
+          "Müller-Bravo, T. E.",
+          "Paraskeva, E.",
+          "Pessi, P. J.",
+          "Pignata, G.",
+          "Rau, A.",
+          "Young, D. R."
+        ],
+        "bibcode": "2026ApJ..1009..180C",
+        "doi": [
+          "10.3847/1538-4357/ae91e7"
+        ],
+        "identifier": [
+          "2026ApJ..1009..180C",
+          "10.3847/1538-4357/ae91e7"
+        ],
+        "page": [
+          "180"
+        ],
+        "pub": "The Astrophysical Journal",
+        "publisher": "IOP",
+        "title": [
+          "SN 2018bsz: Significant Dust Formation in a Nearby Superluminous Supernova"
+        ],
+        "volume": "1009",
         "year": "2026"
       },
       {
@@ -1000,65 +1066,6 @@
         ],
         "volume": "714",
         "year": "2026"
-      },
-      {
-        "author": [
-          "Quirola-Vásquez, J.",
-          "Jonker, P. G.",
-          "Levan, A.",
-          "Malesani, D. B.",
-          "Bauer, F. E.",
-          "Martin-Carrillo, A.",
-          "Corcoran, G.",
-          "Mata Sánchez, D.",
-          "Eyles-Ferris, R. A. J.",
-          "Carotenuto, F.",
-          "Ravasio, M.",
-          "Sánchez-Sierras, J.",
-          "Bright, J.",
-          "Chacón, J. A.",
-          "Cotter, L.",
-          "Cowie, F. J.",
-          "Sarin, N.",
-          "Torres, M. A. P.",
-          "van Dalen, J. N. D.",
-          "van Hoof, A. P. C.",
-          "D'Elia, V.",
-          "Jakobsson, P.",
-          "Habeeb, N.",
-          "Kobayashi, S.",
-          "Saccardi, A.",
-          "De Pasquale, M.",
-          "Xu, D.",
-          "Cheng, Y. H.",
-          "Liang, R. D.",
-          "Sun, H.",
-          "Wang, Y.",
-          "Yuan, W.",
-          "Zhang, W. D."
-        ],
-        "bibcode": "2026A&A...714A.294Q",
-        "doi": [
-          "10.1051/0004-6361/202660911",
-          "10.48550/arXiv.2607.08090"
-        ],
-        "identifier": [
-          "10.1051/0004-6361/202660911",
-          "2026A&A...714A.294Q",
-          "2026arXiv260708090Q",
-          "10.48550/arXiv.2607.08090",
-          "arXiv:2607.08090"
-        ],
-        "page": [
-          "A294"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "publisher": "EDP",
-        "title": [
-          "Multiwavelength constraints on the transient EP250905a"
-        ],
-        "volume": "714",
-        "year": "2026"
       }
     ],
     "numFound": 2190,
@@ -1066,10 +1073,10 @@
     "start": 0
   },
   "responseHeader": {
-    "QTime": 654,
+    "QTime": 353,
     "params": {
       "fl": "title,author,year,pub,volume,page,bibcode,identifier,doi,publisher",
-      "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b0c8665-5a77ce6a45da784632016c0f",
+      "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b0e22c0-41d7711e4ed318647bb20f67",
       "q": "orcid:0000-0002-8686-8737 OR orcid:0000-0002-3690-105X OR orcid:0000-0001-7853-4094 OR orcid:0000-0003-0006-0188 OR orcid:0000-0002-0149-1302 OR orcid:0000-0001-7568-6412 OR orcid:0000-0001-8931-1152 OR orcid:0000-0003-1200-5071 OR orcid:0000-0002-7711-0537",
       "rows": "20",
       "sort": "date desc",
