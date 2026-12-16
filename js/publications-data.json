@@ -1,6 +1,6 @@
 {
   "access_modality": "api",
-  "allocatedBytes": 59484384,
+  "allocatedBytes": 53223984,
   "filtered": "true",
   "response": {
     "docs": [
@@ -123,43 +123,6 @@
       },
       {
         "author": [
-          "Rouse, Benedict L.",
-          "Bauer, Franz E.",
-          "Różański, Tomasz",
-          "Cabrera-Vives, Guillermo",
-          "Arévalo, Patricia",
-          "Rodrigo Donoso Oliva, Cristóbal",
-          "Protopapas, Pavlos",
-          "Richards, Gordon T.",
-          "Sánchez-Sáez, Paula",
-          "Treister, Ezequiel",
-          "Wolf, Christian"
-        ],
-        "bibcode": "2026A&A...716A.105R",
-        "doi": [
-          "10.1051/0004-6361/202662107",
-          "10.48550/arXiv.2607.19640"
-        ],
-        "identifier": [
-          "arXiv:2607.19640",
-          "10.48550/arXiv.2607.19640",
-          "2026A&A...716A.105R",
-          "2026arXiv260719640R",
-          "10.1051/0004-6361/202662107"
-        ],
-        "page": [
-          "A105"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "publisher": "EDP",
-        "title": [
-          "AGNFormer: I. Reconstruction of active galactic nucleus spectra using a probabilistic transformer model"
-        ],
-        "volume": "716",
-        "year": "2026"
-      },
-      {
-        "author": [
           "Johnstone, Makoto A.",
           "Treister, Ezequiel",
           "Bauer, Franz E.",
@@ -205,6 +168,43 @@
           "Erratum: ``Molecular Gas in Major Mergers Hosting Dual and Single AGNs at &lt;10 kpc Nuclear Separations'' (2025, ApJ, 995, 108)"
         ],
         "volume": "1012",
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Rouse, Benedict L.",
+          "Bauer, Franz E.",
+          "Różański, Tomasz",
+          "Cabrera-Vives, Guillermo",
+          "Arévalo, Patricia",
+          "Rodrigo Donoso Oliva, Cristóbal",
+          "Protopapas, Pavlos",
+          "Richards, Gordon T.",
+          "Sánchez-Sáez, Paula",
+          "Treister, Ezequiel",
+          "Wolf, Christian"
+        ],
+        "bibcode": "2026A&A...716A.105R",
+        "doi": [
+          "10.1051/0004-6361/202662107",
+          "10.48550/arXiv.2607.19640"
+        ],
+        "identifier": [
+          "arXiv:2607.19640",
+          "10.48550/arXiv.2607.19640",
+          "2026A&A...716A.105R",
+          "2026arXiv260719640R",
+          "10.1051/0004-6361/202662107"
+        ],
+        "page": [
+          "A105"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "publisher": "EDP",
+        "title": [
+          "AGNFormer: I. Reconstruction of active galactic nucleus spectra using a probabilistic transformer model"
+        ],
+        "volume": "716",
         "year": "2026"
       },
       {
@@ -932,6 +932,44 @@
       },
       {
         "author": [
+          "Anugu, Narsireddy",
+          "Monnier, John D.",
+          "Mérand, Antoine",
+          "Flores, Becky",
+          "Gallenne, Alexandre",
+          "Gies, Douglas R.",
+          "Gutierrez, Mayra",
+          "Klement, Robert",
+          "Kraus, Stefan",
+          "Rajagopal, Jayadev",
+          "Roettenbacher, Rachael M.",
+          "Schaefer, Gail H."
+        ],
+        "bibcode": "2026AJ....172..214A",
+        "doi": [
+          "10.3847/1538-3881/ae9878",
+          "10.48550/arXiv.2607.24956"
+        ],
+        "identifier": [
+          "10.48550/arXiv.2607.24956",
+          "2026arXiv260724956A",
+          "2026AJ....172..214A",
+          "arXiv:2607.24956",
+          "10.3847/1538-3881/ae9878"
+        ],
+        "page": [
+          "214"
+        ],
+        "pub": "The Astronomical Journal",
+        "publisher": "IOP",
+        "title": [
+          "Empirical H- and K-band Limb Darkening for 31 CHARA Stars: A Near-infrared Benchmark for Stellar-Atmosphere Models"
+        ],
+        "volume": "172",
+        "year": "2026"
+      },
+      {
+        "author": [
           "Ackley, Kendall",
           "Botticella, Maria Teresa",
           "Boye, Andreas",
@@ -1012,76 +1050,17 @@
         ],
         "volume": "714",
         "year": "2026"
-      },
-      {
-        "author": [
-          "Quirola-Vásquez, J.",
-          "Jonker, P. G.",
-          "Levan, A.",
-          "Malesani, D. B.",
-          "Bauer, F. E.",
-          "Martin-Carrillo, A.",
-          "Corcoran, G.",
-          "Mata Sánchez, D.",
-          "Eyles-Ferris, R. A. J.",
-          "Carotenuto, F.",
-          "Ravasio, M.",
-          "Sánchez-Sierras, J.",
-          "Bright, J.",
-          "Chacón, J. A.",
-          "Cotter, L.",
-          "Cowie, F. J.",
-          "Sarin, N.",
-          "Torres, M. A. P.",
-          "van Dalen, J. N. D.",
-          "van Hoof, A. P. C.",
-          "D'Elia, V.",
-          "Jakobsson, P.",
-          "Habeeb, N.",
-          "Kobayashi, S.",
-          "Saccardi, A.",
-          "De Pasquale, M.",
-          "Xu, D.",
-          "Cheng, Y. H.",
-          "Liang, R. D.",
-          "Sun, H.",
-          "Wang, Y.",
-          "Yuan, W.",
-          "Zhang, W. D."
-        ],
-        "bibcode": "2026A&A...714A.294Q",
-        "doi": [
-          "10.1051/0004-6361/202660911",
-          "10.48550/arXiv.2607.08090"
-        ],
-        "identifier": [
-          "10.1051/0004-6361/202660911",
-          "2026A&A...714A.294Q",
-          "2026arXiv260708090Q",
-          "10.48550/arXiv.2607.08090",
-          "arXiv:2607.08090"
-        ],
-        "page": [
-          "A294"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "publisher": "EDP",
-        "title": [
-          "Multiwavelength constraints on the transient EP250905a"
-        ],
-        "volume": "714",
-        "year": "2026"
       }
     ],
-    "numFound": 2194,
+    "numFound": 2193,
     "numFoundExact": true,
     "start": 0
   },
   "responseHeader": {
-    "QTime": 482,
+    "QTime": 503,
     "params": {
       "fl": "title,author,year,pub,volume,page,bibcode,identifier,doi,publisher",
-      "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b2224ee-37a996870b6a7fc0142cda1a",
+      "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b22fa51-4ff4a24f3a15345d6f61620b",
       "q": "orcid:0000-0002-8686-8737 OR orcid:0000-0002-3690-105X OR orcid:0000-0001-7853-4094 OR orcid:0000-0003-0006-0188 OR orcid:0000-0002-0149-1302 OR orcid:0000-0001-7568-6412 OR orcid:0000-0001-8931-1152 OR orcid:0000-0003-1200-5071 OR orcid:0000-0002-7711-0537",
       "rows": "20",
       "sort": "date desc",
