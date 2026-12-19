@@ -1,6 +1,6 @@
 {
   "access_modality": "api",
-  "allocatedBytes": 38874544,
+  "allocatedBytes": 48929976,
   "filtered": "true",
   "response": {
     "docs": [
@@ -347,98 +347,114 @@
       },
       {
         "author": [
-          "Peca, Alessandro",
-          "Koss, Michael J.",
-          "Serafinelli, Roberto",
-          "Urry, C. Megan",
-          "Ricci, Claudio",
-          "Fukumura, Keigo",
-          "Gaspari, Massimo",
-          "Kammoun, Elias",
-          "Tortosa, Alessia",
-          "Cerini, Giulia",
-          "Boorman, Peter G.",
-          "Mushotzky, Richard",
-          "D'Amato, Quirino"
+          "Olivares, V.",
+          "O'Sullivan, E.",
+          "Temi, P.",
+          "Suárez, S.",
+          "Kolokythas, K.",
+          "Gaspari, M.",
+          "Ubertosi, F.",
+          "Aravena, M.",
+          "Combes, F.",
+          "Su, Y.",
+          "Salomé, P.",
+          "Treister, E.",
+          "Gitti, M.",
+          "Brighenti, F.",
+          "Gendron-Marsolais, M.-L."
         ],
-        "bibcode": "2026ApJ..1011...25P",
+        "bibcode": "2026A&A...715A.452O",
         "doi": [
-          "10.3847/1538-4357/aea573",
-          "10.48550/arXiv.2609.03019"
+          "10.1051/0004-6361/202660786",
+          "10.48550/arXiv.2610.27169"
         ],
         "identifier": [
-          "2026ApJ..1011...25P",
-          "10.3847/1538-4357/aea573",
-          "2026arXiv260903019P",
-          "10.48550/arXiv.2609.03019",
-          "arXiv:2609.03019"
+          "arXiv:2610.27169",
+          "2026arXiv261027169O",
+          "10.1051/0004-6361/202660786",
+          "2026A&A...715A.452O",
+          "10.48550/arXiv.2610.27169"
         ],
         "page": [
-          "25"
+          "A452"
         ],
-        "pub": "The Astrophysical Journal",
-        "publisher": "IOP",
+        "pub": "Astronomy and Astrophysics",
+        "publisher": "EDP",
         "title": [
-          "Multiepoch Detection of an Ultrafast Inflow in ESP 39607: Evidence for an Accretion Cascade"
+          "A MUSE study of stellar and ionized-gas kinematics in central group galaxies"
         ],
-        "volume": "1011",
+        "volume": "715",
         "year": "2026"
       },
       {
         "author": [
-          "Liao, Cheng-Lin",
-          "Boogaard, Leindert A.",
-          "Hodge, Jacqueline A.",
-          "Li, J.",
-          "da Cunha, E.",
-          "Sharda, P.",
-          "Battisti, A.",
-          "Lagos, C.",
-          "Kaasinen, M.",
-          "Smail, I.",
-          "Aravena, M.",
-          "Bauer, F. E.",
-          "Cochrane, R. K.",
-          "Colina, L.",
-          "Cox, P.",
-          "Decarli, R.",
-          "Díaz-Santos, T.",
-          "Aranda, R. Fernández",
-          "Geesink, N. N.",
-          "Inami, H.",
-          "Magnelli, B.",
-          "Melinder, J.",
-          "Neeleman, M.",
-          "Östlin, G.",
-          "Popping, G.",
-          "Riechers, D. A.",
-          "Shivaei, I.",
-          "van der Werf, P.",
-          "Walter, F.",
-          "Weiss, A."
+          "Gianolli, V. E.",
+          "Petrucci, P.-O.",
+          "Bianchi, S.",
+          "Brusa, M.",
+          "Lanzuisi, G.",
+          "Matzeu, G. A.",
+          "Mehdipour, M.",
+          "Ursini, F.",
+          "Torres-Albà, N.",
+          "Amenta, E.",
+          "Behar, E.",
+          "Borrelli, L.",
+          "Cappi, M.",
+          "Comastri, A.",
+          "Costantini, E.",
+          "Dadina, M.",
+          "De Marco, B.",
+          "De Rosa, A.",
+          "Giustini, M.",
+          "Kraemer, S.",
+          "Kriss, G.",
+          "Krongold, Y.",
+          "Longinotti, A. L.",
+          "Mathur, S.",
+          "Middei, R.",
+          "Miniutti, G.",
+          "Nardini, E.",
+          "Peluso, S.",
+          "Piconcelli, E.",
+          "Ponti, G.",
+          "Serafinelli, R.",
+          "Tombesi, F.",
+          "Tortosa, A.",
+          "Vignali, C.",
+          "Cox, I.",
+          "Marchesi, S.",
+          "Parra, M.",
+          "Ajello, M.",
+          "Mukherjee, T.",
+          "Pal, I.",
+          "Patel, P.",
+          "Pizzetti, A.",
+          "Sengupta, D.",
+          "Silver, R.",
+          "Zhao, X."
         ],
-        "bibcode": "2026MNRAS.552g1732L",
+        "bibcode": "2026A&A...715A.346G",
         "doi": [
-          "10.1093/mnras/stag1732",
-          "10.48550/arXiv.2609.12059"
+          "10.1051/0004-6361/202662555",
+          "10.48550/arXiv.2610.26936"
         ],
         "identifier": [
-          "10.1093/mnras/stag1732",
-          "10.48550/arXiv.2609.12059",
-          "arXiv:2609.12059",
-          "2026MNRAS.552g1732L",
-          "2026MNRAS.tmp.1617L",
-          "2026arXiv260912059L"
+          "10.48550/arXiv.2610.26936",
+          "2026A&A...715A.346G",
+          "10.1051/0004-6361/202662555",
+          "2026arXiv261026936G",
+          "arXiv:2610.26936"
         ],
         "page": [
-          "stag1732"
+          "A346"
         ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "publisher": "OUP",
+        "pub": "Astronomy and Astrophysics",
+        "publisher": "EDP",
         "title": [
-          "Resolved SED modelling with JWST and ALMA: the role of stellar mass surface density in regulating star formation in cosmic noon galaxies"
+          "Supermassive Black Hole Winds in X-rays: SUBWAYS: VI. Interplay between the soft X-ray excess and ultrafast outflows"
         ],
-        "volume": "552",
+        "volume": "715",
         "year": "2026"
       },
       {
@@ -538,112 +554,50 @@
       },
       {
         "author": [
-          "Gianolli, V. E.",
-          "Petrucci, P.-O.",
-          "Bianchi, S.",
-          "Brusa, M.",
-          "Lanzuisi, G.",
-          "Matzeu, G. A.",
-          "Mehdipour, M.",
-          "Ursini, F.",
-          "Torres-Albà, N.",
-          "Amenta, E.",
-          "Behar, E.",
-          "Borrelli, L.",
-          "Cappi, M.",
-          "Comastri, A.",
-          "Costantini, E.",
-          "Dadina, M.",
-          "De Marco, B.",
-          "De Rosa, A.",
-          "Giustini, M.",
-          "Kraemer, S.",
-          "Kriss, G.",
-          "Krongold, Y.",
-          "Longinotti, A. L.",
-          "Mathur, S.",
-          "Middei, R.",
-          "Miniutti, G.",
-          "Nardini, E.",
-          "Peluso, S.",
-          "Piconcelli, E.",
-          "Ponti, G.",
-          "Serafinelli, R.",
-          "Tombesi, F.",
-          "Tortosa, A.",
-          "Vignali, C.",
-          "Cox, I.",
-          "Marchesi, S.",
-          "Parra, M.",
-          "Ajello, M.",
-          "Mukherjee, T.",
-          "Pal, I.",
-          "Patel, P.",
-          "Pizzetti, A.",
-          "Sengupta, D.",
-          "Silver, R.",
-          "Zhao, X."
+          "Kiviaho, Wilma",
+          "Kervella, Pierre",
+          "Juvela, Mika",
+          "Gallenne, Alexandre",
+          "Nardetto, Nicolas",
+          "Babusiaux, Carine",
+          "Lallement, Rosine",
+          "Hocdé, Vincent",
+          "Bras, Garance",
+          "Evans, Nancy Remage",
+          "Mérand, Antoine",
+          "Pietrzyński, Grzegorz",
+          "Hajdu, Gergely",
+          "Netzel, Henryka",
+          "Salinas, Ricardo",
+          "Pilecki, Bogumił",
+          "Gałan, Cezary",
+          "Arenou, Frédéric",
+          "Bailleul, Manon",
+          "Sivkova, Katia",
+          "González-Vargas, Daniela",
+          "Breuval, Louise",
+          "Rathour, Rajeev Singh",
+          "Apostolova, Brankica"
         ],
-        "bibcode": "2026A&A...715A.346G",
+        "bibcode": "2026A&A...715A.181K",
         "doi": [
-          "10.1051/0004-6361/202662555",
-          "10.48550/arXiv.2610.26936"
+          "10.1051/0004-6361/202661702",
+          "10.48550/arXiv.2609.28406"
         ],
         "identifier": [
-          "10.48550/arXiv.2610.26936",
-          "2026A&A...715A.346G",
-          "10.1051/0004-6361/202662555",
-          "2026arXiv261026936G",
-          "arXiv:2610.26936"
+          "10.1051/0004-6361/202661702",
+          "10.48550/arXiv.2609.28406",
+          "2026A&A...715A.181K",
+          "2026arXiv260928406K",
+          "arXiv:2609.28406"
         ],
         "page": [
-          "A346"
+          "A181"
         ],
         "pub": "Astronomy and Astrophysics",
         "publisher": "EDP",
         "title": [
-          "Supermassive Black Hole Winds in X-rays: SUBWAYS: VI. Interplay between the soft X-ray excess and ultrafast outflows"
-        ],
-        "volume": "715",
-        "year": "2026"
-      },
-      {
-        "author": [
-          "Olivares, V.",
-          "O'Sullivan, E.",
-          "Temi, P.",
-          "Suárez, S.",
-          "Kolokythas, K.",
-          "Gaspari, M.",
-          "Ubertosi, F.",
-          "Aravena, M.",
-          "Combes, F.",
-          "Su, Y.",
-          "Salomé, P.",
-          "Treister, E.",
-          "Gitti, M.",
-          "Brighenti, F.",
-          "Gendron-Marsolais, M.-L."
-        ],
-        "bibcode": "2026A&A...715A.452O",
-        "doi": [
-          "10.1051/0004-6361/202660786",
-          "10.48550/arXiv.2610.27169"
-        ],
-        "identifier": [
-          "arXiv:2610.27169",
-          "2026arXiv261027169O",
-          "10.1051/0004-6361/202660786",
-          "2026A&A...715A.452O",
-          "10.48550/arXiv.2610.27169"
-        ],
-        "page": [
-          "A452"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "publisher": "EDP",
-        "title": [
-          "A MUSE study of stellar and ionized-gas kinematics in central group galaxies"
+          "Interstellar extinction of classical Cepheids from neighboring stars: I. Methodology and application to 16 Galactic Cepheids"
         ],
         "volume": "715",
         "year": "2026"
@@ -700,52 +654,98 @@
       },
       {
         "author": [
-          "Kiviaho, Wilma",
-          "Kervella, Pierre",
-          "Juvela, Mika",
-          "Gallenne, Alexandre",
-          "Nardetto, Nicolas",
-          "Babusiaux, Carine",
-          "Lallement, Rosine",
-          "Hocdé, Vincent",
-          "Bras, Garance",
-          "Evans, Nancy Remage",
-          "Mérand, Antoine",
-          "Pietrzyński, Grzegorz",
-          "Hajdu, Gergely",
-          "Netzel, Henryka",
-          "Salinas, Ricardo",
-          "Pilecki, Bogumił",
-          "Gałan, Cezary",
-          "Arenou, Frédéric",
-          "Bailleul, Manon",
-          "Sivkova, Katia",
-          "González-Vargas, Daniela",
-          "Breuval, Louise",
-          "Rathour, Rajeev Singh",
-          "Apostolova, Brankica"
+          "Peca, Alessandro",
+          "Koss, Michael J.",
+          "Serafinelli, Roberto",
+          "Urry, C. Megan",
+          "Ricci, Claudio",
+          "Fukumura, Keigo",
+          "Gaspari, Massimo",
+          "Kammoun, Elias",
+          "Tortosa, Alessia",
+          "Cerini, Giulia",
+          "Boorman, Peter G.",
+          "Mushotzky, Richard",
+          "D'Amato, Quirino"
         ],
-        "bibcode": "2026A&A...715A.181K",
+        "bibcode": "2026ApJ..1011...25P",
         "doi": [
-          "10.1051/0004-6361/202661702",
-          "10.48550/arXiv.2609.28406"
+          "10.3847/1538-4357/aea573",
+          "10.48550/arXiv.2609.03019"
         ],
         "identifier": [
-          "10.1051/0004-6361/202661702",
-          "10.48550/arXiv.2609.28406",
-          "2026A&A...715A.181K",
-          "2026arXiv260928406K",
-          "arXiv:2609.28406"
+          "2026ApJ..1011...25P",
+          "10.3847/1538-4357/aea573",
+          "2026arXiv260903019P",
+          "10.48550/arXiv.2609.03019",
+          "arXiv:2609.03019"
         ],
         "page": [
-          "A181"
+          "25"
         ],
-        "pub": "Astronomy and Astrophysics",
-        "publisher": "EDP",
+        "pub": "The Astrophysical Journal",
+        "publisher": "IOP",
         "title": [
-          "Interstellar extinction of classical Cepheids from neighboring stars: I. Methodology and application to 16 Galactic Cepheids"
+          "Multiepoch Detection of an Ultrafast Inflow in ESP 39607: Evidence for an Accretion Cascade"
         ],
-        "volume": "715",
+        "volume": "1011",
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Liao, Cheng-Lin",
+          "Boogaard, Leindert A.",
+          "Hodge, Jacqueline A.",
+          "Li, J.",
+          "da Cunha, E.",
+          "Sharda, P.",
+          "Battisti, A.",
+          "Lagos, C.",
+          "Kaasinen, M.",
+          "Smail, I.",
+          "Aravena, M.",
+          "Bauer, F. E.",
+          "Cochrane, R. K.",
+          "Colina, L.",
+          "Cox, P.",
+          "Decarli, R.",
+          "Díaz-Santos, T.",
+          "Aranda, R. Fernández",
+          "Geesink, N. N.",
+          "Inami, H.",
+          "Magnelli, B.",
+          "Melinder, J.",
+          "Neeleman, M.",
+          "Östlin, G.",
+          "Popping, G.",
+          "Riechers, D. A.",
+          "Shivaei, I.",
+          "van der Werf, P.",
+          "Walter, F.",
+          "Weiss, A."
+        ],
+        "bibcode": "2026MNRAS.552g1732L",
+        "doi": [
+          "10.1093/mnras/stag1732",
+          "10.48550/arXiv.2609.12059"
+        ],
+        "identifier": [
+          "10.1093/mnras/stag1732",
+          "10.48550/arXiv.2609.12059",
+          "arXiv:2609.12059",
+          "2026MNRAS.552g1732L",
+          "2026MNRAS.tmp.1617L",
+          "2026arXiv260912059L"
+        ],
+        "page": [
+          "stag1732"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "publisher": "OUP",
+        "title": [
+          "Resolved SED modelling with JWST and ALMA: the role of stellar mass surface density in regulating star formation in cosmic noon galaxies"
+        ],
+        "volume": "552",
         "year": "2026"
       },
       {
@@ -1072,15 +1072,15 @@
         "year": "2026"
       }
     ],
-    "numFound": 2152,
+    "numFound": 2193,
     "numFoundExact": true,
     "start": 0
   },
   "responseHeader": {
-    "QTime": 374,
+    "QTime": 354,
     "params": {
       "fl": "title,author,year,pub,volume,page,bibcode,identifier,doi,publisher",
-      "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b256db5-668cf65e13a1105262fe7206",
+      "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b26b46b-08bae81177d571373c51ecea",
       "q": "orcid:0000-0002-8686-8737 OR orcid:0000-0002-3690-105X OR orcid:0000-0001-7853-4094 OR orcid:0000-0003-0006-0188 OR orcid:0000-0002-0149-1302 OR orcid:0000-0001-7568-6412 OR orcid:0000-0001-8931-1152 OR orcid:0000-0003-1200-5071 OR orcid:0000-0002-7711-0537",
       "rows": "20",
       "sort": "date desc",
