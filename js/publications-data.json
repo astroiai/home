@@ -1,123 +1,46 @@
 {
   "access_modality": "api",
-  "allocatedBytes": 45748112,
+  "allocatedBytes": 48097192,
   "filtered": "true",
   "response": {
     "docs": [
       {
         "author": [
-          "Johnstone, Makoto A.",
-          "Treister, Ezequiel",
-          "Bauer, Franz E.",
-          "Chang, Chin-Shin",
-          "Cicone, Claudia",
-          "Koss, Michael J.",
-          "del Moral-Castro, Ignacio",
-          "Muller-Sanchez, Francisco",
-          "Privon, George C.",
-          "Ricci, Claudio",
-          "Scoville, Nick",
-          "Venturi, Giacomo",
-          "Barcos-Muñoz, Loreto",
-          "Armus, Lee",
-          "Blecha, Laura",
-          "Casey, Caitlin",
-          "Comerford, Julia",
-          "Evans, Aaron",
-          "Kawamuro, Taiki",
-          "Medling, Anne M.",
-          "Messias, Hugo",
-          "Nagar, Neil",
-          "Rojas, Alejandra",
-          "Sanders, David",
-          "Trakhtenbrot, Benny",
-          "U, Vivian",
-          "Urry, Meg"
+          "Sivkova, K.",
+          "Kervella, P.",
+          "Gallenne, A.",
+          "Decin, L.",
+          "Nardetto, N.",
+          "Arenou, F.",
+          "Mérand, A.",
+          "Evans, N. R.",
+          "Apostolova, B.",
+          "Bailleul, M. C.",
+          "Rathour, R. S.",
+          "Kiviaho, W.",
+          "Bras, G.",
+          "Hocdé, V.",
+          "Breuval, L.",
+          "Vert, C.",
+          "González-Vargas, D."
         ],
-        "bibcode": "2026ApJ..1012..276J",
+        "bibcode": "2026A&A...716A.143S",
         "doi": [
-          "10.3847/1538-4357/aebf73"
+          "10.1051/0004-6361/202661416"
         ],
         "identifier": [
-          "2026ApJ..1012..276J",
-          "10.3847/1538-4357/aebf73"
+          "10.1051/0004-6361/202661416",
+          "2026A&A...716A.143S"
         ],
         "page": [
-          "276"
-        ],
-        "pub": "The Astrophysical Journal",
-        "publisher": "IOP",
-        "title": [
-          "Erratum: ``Molecular Gas in Major Mergers Hosting Dual and Single AGNs at &lt;10 kpc Nuclear Separations'' (2025, ApJ, 995, 108)"
-        ],
-        "volume": "1012",
-        "year": "2026"
-      },
-      {
-        "author": [
-          "Rouse, Benedict L.",
-          "Bauer, Franz E.",
-          "Różański, Tomasz",
-          "Cabrera-Vives, Guillermo",
-          "Arévalo, Patricia",
-          "Rodrigo Donoso Oliva, Cristóbal",
-          "Protopapas, Pavlos",
-          "Richards, Gordon T.",
-          "Sánchez-Sáez, Paula",
-          "Treister, Ezequiel",
-          "Wolf, Christian"
-        ],
-        "bibcode": "2026A&A...716A.105R",
-        "doi": [
-          "10.1051/0004-6361/202662107",
-          "10.48550/arXiv.2607.19640"
-        ],
-        "identifier": [
-          "arXiv:2607.19640",
-          "10.48550/arXiv.2607.19640",
-          "2026A&A...716A.105R",
-          "2026arXiv260719640R",
-          "10.1051/0004-6361/202662107"
-        ],
-        "page": [
-          "A105"
+          "A143"
         ],
         "pub": "Astronomy and Astrophysics",
         "publisher": "Springer",
         "title": [
-          "AGNFormer: I. Reconstruction of active galactic nucleus spectra using a probabilistic transformer model"
+          "Astrometric modeling of unresolved variable binary systems: I. Application to Gaia DR4 epoch astrometry of classical Cepheids"
         ],
         "volume": "716",
-        "year": "2026"
-      },
-      {
-        "author": [
-          "Anugu, Narsireddy",
-          "Gallenne, Alexandre",
-          "Kervella, Pierre",
-          "Rains, Adam D."
-        ],
-        "bibcode": "2026AJ....172..332A",
-        "doi": [
-          "10.3847/1538-3881/aeb9d3",
-          "10.48550/arXiv.2610.33373"
-        ],
-        "identifier": [
-          "2026AJ....172..332A",
-          "2026arXiv261033373A",
-          "10.3847/1538-3881/aeb9d3",
-          "arXiv:2610.33373",
-          "10.48550/arXiv.2610.33373"
-        ],
-        "page": [
-          "332"
-        ],
-        "pub": "The Astronomical Journal",
-        "publisher": "IOP",
-        "title": [
-          "Proxima Centauri's Angular Diameter Revisited"
-        ],
-        "volume": "172",
         "year": "2026"
       },
       {
@@ -209,35 +132,81 @@
       },
       {
         "author": [
-          "Venselaar, Sophie M.",
-          "Ricci, Claudio",
-          "Inoue, Yoshiyuki",
-          "Chang, Chin-Shin",
-          "Doi, Akihiro",
-          "Barnier, Noemi",
-          "Kawamuro, Taiki",
-          "Aalto, Susanne",
-          "Hamamoto, Momoka",
-          "Shablovinskaya, Elena",
-          "Treister, Ezequiel"
+          "Anugu, Narsireddy",
+          "Gallenne, Alexandre",
+          "Kervella, Pierre",
+          "Rains, Adam D."
         ],
-        "bibcode": "2026ApJ..1013..219V",
+        "bibcode": "2026AJ....172..332A",
         "doi": [
-          "10.3847/1538-4357/aeba8b"
+          "10.3847/1538-3881/aeb9d3",
+          "10.48550/arXiv.2610.33373"
         ],
         "identifier": [
-          "2026ApJ..1013..219V",
-          "10.3847/1538-4357/aeba8b"
+          "2026AJ....172..332A",
+          "2026arXiv261033373A",
+          "10.3847/1538-3881/aeb9d3",
+          "arXiv:2610.33373",
+          "10.48550/arXiv.2610.33373"
         ],
         "page": [
-          "219"
+          "332"
+        ],
+        "pub": "The Astronomical Journal",
+        "publisher": "IOP",
+        "title": [
+          "Proxima Centauri's Angular Diameter Revisited"
+        ],
+        "volume": "172",
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Johnstone, Makoto A.",
+          "Treister, Ezequiel",
+          "Bauer, Franz E.",
+          "Chang, Chin-Shin",
+          "Cicone, Claudia",
+          "Koss, Michael J.",
+          "del Moral-Castro, Ignacio",
+          "Muller-Sanchez, Francisco",
+          "Privon, George C.",
+          "Ricci, Claudio",
+          "Scoville, Nick",
+          "Venturi, Giacomo",
+          "Barcos-Muñoz, Loreto",
+          "Armus, Lee",
+          "Blecha, Laura",
+          "Casey, Caitlin",
+          "Comerford, Julia",
+          "Evans, Aaron",
+          "Kawamuro, Taiki",
+          "Medling, Anne M.",
+          "Messias, Hugo",
+          "Nagar, Neil",
+          "Rojas, Alejandra",
+          "Sanders, David",
+          "Trakhtenbrot, Benny",
+          "U, Vivian",
+          "Urry, Meg"
+        ],
+        "bibcode": "2026ApJ..1012..276J",
+        "doi": [
+          "10.3847/1538-4357/aebf73"
+        ],
+        "identifier": [
+          "2026ApJ..1012..276J",
+          "10.3847/1538-4357/aebf73"
+        ],
+        "page": [
+          "276"
         ],
         "pub": "The Astrophysical Journal",
-        "publisher": "UChicago",
+        "publisher": "IOP",
         "title": [
-          "Nuclear Millimeter Continuum Emission in Radio-quiet Active Galactic Nuclei: An ALMA Spectral and Variability Study"
+          "Erratum: ``Molecular Gas in Major Mergers Hosting Dual and Single AGNs at &lt;10 kpc Nuclear Separations'' (2025, ApJ, 995, 108)"
         ],
-        "volume": "1013",
+        "volume": "1012",
         "year": "2026"
       },
       {
@@ -320,41 +289,362 @@
       },
       {
         "author": [
-          "Sivkova, K.",
-          "Kervella, P.",
-          "Gallenne, A.",
-          "Decin, L.",
-          "Nardetto, N.",
-          "Arenou, F.",
-          "Mérand, A.",
-          "Evans, N. R.",
-          "Apostolova, B.",
-          "Bailleul, M. C.",
-          "Rathour, R. S.",
-          "Kiviaho, W.",
-          "Bras, G.",
-          "Hocdé, V.",
-          "Breuval, L.",
-          "Vert, C.",
-          "González-Vargas, D."
+          "Rouse, Benedict L.",
+          "Bauer, Franz E.",
+          "Różański, Tomasz",
+          "Cabrera-Vives, Guillermo",
+          "Arévalo, Patricia",
+          "Rodrigo Donoso Oliva, Cristóbal",
+          "Protopapas, Pavlos",
+          "Richards, Gordon T.",
+          "Sánchez-Sáez, Paula",
+          "Treister, Ezequiel",
+          "Wolf, Christian"
         ],
-        "bibcode": "2026A&A...716A.143S",
+        "bibcode": "2026A&A...716A.105R",
         "doi": [
-          "10.1051/0004-6361/202661416"
+          "10.1051/0004-6361/202662107",
+          "10.48550/arXiv.2607.19640"
         ],
         "identifier": [
-          "10.1051/0004-6361/202661416",
-          "2026A&A...716A.143S"
+          "arXiv:2607.19640",
+          "10.48550/arXiv.2607.19640",
+          "2026A&A...716A.105R",
+          "2026arXiv260719640R",
+          "10.1051/0004-6361/202662107"
         ],
         "page": [
-          "A143"
+          "A105"
         ],
         "pub": "Astronomy and Astrophysics",
         "publisher": "Springer",
         "title": [
-          "Astrometric modeling of unresolved variable binary systems: I. Application to Gaia DR4 epoch astrometry of classical Cepheids"
+          "AGNFormer: I. Reconstruction of active galactic nucleus spectra using a probabilistic transformer model"
         ],
         "volume": "716",
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Venselaar, Sophie M.",
+          "Ricci, Claudio",
+          "Inoue, Yoshiyuki",
+          "Chang, Chin-Shin",
+          "Doi, Akihiro",
+          "Barnier, Noemi",
+          "Kawamuro, Taiki",
+          "Aalto, Susanne",
+          "Hamamoto, Momoka",
+          "Shablovinskaya, Elena",
+          "Treister, Ezequiel"
+        ],
+        "bibcode": "2026ApJ..1013..219V",
+        "doi": [
+          "10.3847/1538-4357/aeba8b"
+        ],
+        "identifier": [
+          "2026ApJ..1013..219V",
+          "10.3847/1538-4357/aeba8b"
+        ],
+        "page": [
+          "219"
+        ],
+        "pub": "The Astrophysical Journal",
+        "publisher": "UChicago",
+        "title": [
+          "Nuclear Millimeter Continuum Emission in Radio-quiet Active Galactic Nuclei: An ALMA Spectral and Variability Study"
+        ],
+        "volume": "1013",
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Kiviaho, Wilma",
+          "Kervella, Pierre",
+          "Juvela, Mika",
+          "Gallenne, Alexandre",
+          "Nardetto, Nicolas",
+          "Babusiaux, Carine",
+          "Lallement, Rosine",
+          "Hocdé, Vincent",
+          "Bras, Garance",
+          "Evans, Nancy Remage",
+          "Mérand, Antoine",
+          "Pietrzyński, Grzegorz",
+          "Hajdu, Gergely",
+          "Netzel, Henryka",
+          "Salinas, Ricardo",
+          "Pilecki, Bogumił",
+          "Gałan, Cezary",
+          "Arenou, Frédéric",
+          "Bailleul, Manon",
+          "Sivkova, Katia",
+          "González-Vargas, Daniela",
+          "Breuval, Louise",
+          "Rathour, Rajeev Singh",
+          "Apostolova, Brankica"
+        ],
+        "bibcode": "2026A&A...715A.181K",
+        "doi": [
+          "10.1051/0004-6361/202661702",
+          "10.48550/arXiv.2609.28406"
+        ],
+        "identifier": [
+          "10.1051/0004-6361/202661702",
+          "10.48550/arXiv.2609.28406",
+          "2026A&A...715A.181K",
+          "2026arXiv260928406K",
+          "arXiv:2609.28406"
+        ],
+        "page": [
+          "A181"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "publisher": "EDP",
+        "title": [
+          "Interstellar extinction of classical Cepheids from neighboring stars: I. Methodology and application to 16 Galactic Cepheids"
+        ],
+        "volume": "715",
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Zhao, Guoying",
+          "Cao, Duo-Le",
+          "Shen, Rong-Feng",
+          "Sun, Hui",
+          "Jin, Chi-Chuan",
+          "Yuan, Wei-Min",
+          "Wang, Chen-Wei",
+          "Xiong, Shao-Lin",
+          "Svinkin, Dmitry",
+          "Xu, Dong",
+          "Jiang, Shuai-Qing",
+          "Jonker, Peter G.",
+          "Wang, Yun",
+          "Zhou, Hao",
+          "Zhou, Chang",
+          "Chen, Xinlei",
+          "Chatterjee, Kaushik",
+          "Wu, Xue-Feng",
+          "Wang, Xiao-Feng",
+          "Chen, Chun",
+          "Liu, Yuan",
+          "Levan, Andrew J.",
+          "Chacon Chavez, Jennifer Alexandra",
+          "Quirola-Vásquez, Jonathan",
+          "Bauer, Franz E.",
+          "Martin-Carrillo, Antonio",
+          "Corcoran, Gregory",
+          "Malesani, Daniele B.",
+          "Frederiks, Dmitry",
+          "Ridnaia, Anna",
+          "Lysenko, Alexandra L.",
+          "Ulanov, Mikhail",
+          "Tsvetkova, Anastasia"
+        ],
+        "bibcode": "2026A&A...715A.230Z",
+        "doi": [
+          "10.1051/0004-6361/202660325",
+          "10.48550/arXiv.2604.21624"
+        ],
+        "identifier": [
+          "10.1051/0004-6361/202660325",
+          "10.48550/arXiv.2604.21624",
+          "2026arXiv260421624Z",
+          "2026A&A...715A.230Z",
+          "arXiv:2604.21624"
+        ],
+        "page": [
+          "A230"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "publisher": "EDP",
+        "title": [
+          "Multiwavelength study of EP250416a/GRB 250416C: An optically dark, long GRB with a late jet break"
+        ],
+        "volume": "715",
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Piana, Olmo",
+          "Gaspari, Massimo",
+          "Cammelli, Vieri",
+          "Barbani, Filippo",
+          "Brustio, Davide M.",
+          "Stel, Giovanni",
+          "Olivares, Valeria",
+          "Danehkar, Ashkbiz",
+          "Temi, Pasquale",
+          "Serafinelli, Roberto",
+          "Salvestrini, Francesco",
+          "Maccagni, Filippo M.",
+          "Tombesi, Francesco"
+        ],
+        "bibcode": "2026A&A...715A.171P",
+        "doi": [
+          "10.1051/0004-6361/202661140"
+        ],
+        "identifier": [
+          "10.1051/0004-6361/202661140",
+          "2026A&A...715A.171P"
+        ],
+        "page": [
+          "A171"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "publisher": "EDP",
+        "title": [
+          "BLACKHOLEWEATHER - Spin-coupled chaotic cold accretion across the meso scale: Kinematics and variability"
+        ],
+        "volume": "715",
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Peca, Alessandro",
+          "Koss, Michael J.",
+          "Serafinelli, Roberto",
+          "Urry, C. Megan",
+          "Ricci, Claudio",
+          "Fukumura, Keigo",
+          "Gaspari, Massimo",
+          "Kammoun, Elias",
+          "Tortosa, Alessia",
+          "Cerini, Giulia",
+          "Boorman, Peter G.",
+          "Mushotzky, Richard",
+          "D'Amato, Quirino"
+        ],
+        "bibcode": "2026ApJ..1011...25P",
+        "doi": [
+          "10.3847/1538-4357/aea573",
+          "10.48550/arXiv.2609.03019"
+        ],
+        "identifier": [
+          "2026ApJ..1011...25P",
+          "10.3847/1538-4357/aea573",
+          "2026arXiv260903019P",
+          "10.48550/arXiv.2609.03019",
+          "arXiv:2609.03019"
+        ],
+        "page": [
+          "25"
+        ],
+        "pub": "The Astrophysical Journal",
+        "publisher": "IOP",
+        "title": [
+          "Multiepoch Detection of an Ultrafast Inflow in ESP 39607: Evidence for an Accretion Cascade"
+        ],
+        "volume": "1011",
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Liao, Cheng-Lin",
+          "Boogaard, Leindert A.",
+          "Hodge, Jacqueline A.",
+          "Li, J.",
+          "da Cunha, E.",
+          "Sharda, P.",
+          "Battisti, A.",
+          "Lagos, C.",
+          "Kaasinen, M.",
+          "Smail, I.",
+          "Aravena, M.",
+          "Bauer, F. E.",
+          "Cochrane, R. K.",
+          "Colina, L.",
+          "Cox, P.",
+          "Decarli, R.",
+          "Díaz-Santos, T.",
+          "Aranda, R. Fernández",
+          "Geesink, N. N.",
+          "Inami, H.",
+          "Magnelli, B.",
+          "Melinder, J.",
+          "Neeleman, M.",
+          "Östlin, G.",
+          "Popping, G.",
+          "Riechers, D. A.",
+          "Shivaei, I.",
+          "van der Werf, P.",
+          "Walter, F.",
+          "Weiss, A."
+        ],
+        "bibcode": "2026MNRAS.552g1732L",
+        "doi": [
+          "10.1093/mnras/stag1732",
+          "10.48550/arXiv.2609.12059"
+        ],
+        "identifier": [
+          "10.1093/mnras/stag1732",
+          "10.48550/arXiv.2609.12059",
+          "arXiv:2609.12059",
+          "2026MNRAS.552g1732L",
+          "2026MNRAS.tmp.1617L",
+          "2026arXiv260912059L"
+        ],
+        "page": [
+          "stag1732"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "publisher": "OUP",
+        "title": [
+          "Resolved SED modelling with JWST and ALMA: the role of stellar mass surface density in regulating star formation in cosmic noon galaxies"
+        ],
+        "volume": "552",
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Severgnini, P.",
+          "Vignali, C.",
+          "De Rosa, A.",
+          "Portaluri, E.",
+          "Rigamonti, F.",
+          "Battistini, L.",
+          "Bertassi, L.",
+          "Bertola, E.",
+          "Bianchi, S.",
+          "Bortolas, E.",
+          "Cicone, C.",
+          "D'Amato, Q.",
+          "Della Ceca, R.",
+          "Delvecchio, I.",
+          "Dotti, M.",
+          "Harms, J.",
+          "Lamperti, I.",
+          "Mannucci, F.",
+          "Parvatikar, M.",
+          "Sala, B.",
+          "Scialpi, M.",
+          "Serafinelli, R.",
+          "Singh, J.",
+          "Zanchettin, M. V."
+        ],
+        "bibcode": "2026NewA..12802610S",
+        "doi": [
+          "10.1016/j.newast.2026.102610",
+          "10.48550/arXiv.2606.30727"
+        ],
+        "identifier": [
+          "2026NewA..12802610S",
+          "10.1016/j.newast.2026.102610",
+          "2026arXiv260630727S",
+          "10.48550/arXiv.2606.30727",
+          "arXiv:2606.30727"
+        ],
+        "page": [
+          "102610"
+        ],
+        "pub": "New Astronomy",
+        "publisher": "Elsevier",
+        "title": [
+          "A new era for dual AGN science with SHARP"
+        ],
+        "volume": "128",
         "year": "2026"
       },
       {
@@ -489,340 +779,9 @@
           "A240"
         ],
         "pub": "Astronomy and Astrophysics",
-        "publisher": "EDP",
+        "publisher": "Springer",
         "title": [
           "Super-Eddington accretion and early-stage feedback in Ton S180"
-        ],
-        "volume": "715",
-        "year": "2026"
-      },
-      {
-        "author": [
-          "Piana, Olmo",
-          "Gaspari, Massimo",
-          "Cammelli, Vieri",
-          "Barbani, Filippo",
-          "Brustio, Davide M.",
-          "Stel, Giovanni",
-          "Olivares, Valeria",
-          "Danehkar, Ashkbiz",
-          "Temi, Pasquale",
-          "Serafinelli, Roberto",
-          "Salvestrini, Francesco",
-          "Maccagni, Filippo M.",
-          "Tombesi, Francesco"
-        ],
-        "bibcode": "2026A&A...715A.171P",
-        "doi": [
-          "10.1051/0004-6361/202661140"
-        ],
-        "identifier": [
-          "10.1051/0004-6361/202661140",
-          "2026A&A...715A.171P"
-        ],
-        "page": [
-          "A171"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "publisher": "EDP",
-        "title": [
-          "BLACKHOLEWEATHER - Spin-coupled chaotic cold accretion across the meso scale: Kinematics and variability"
-        ],
-        "volume": "715",
-        "year": "2026"
-      },
-      {
-        "author": [
-          "Severgnini, P.",
-          "Vignali, C.",
-          "De Rosa, A.",
-          "Portaluri, E.",
-          "Rigamonti, F.",
-          "Battistini, L.",
-          "Bertassi, L.",
-          "Bertola, E.",
-          "Bianchi, S.",
-          "Bortolas, E.",
-          "Cicone, C.",
-          "D'Amato, Q.",
-          "Della Ceca, R.",
-          "Delvecchio, I.",
-          "Dotti, M.",
-          "Harms, J.",
-          "Lamperti, I.",
-          "Mannucci, F.",
-          "Parvatikar, M.",
-          "Sala, B.",
-          "Scialpi, M.",
-          "Serafinelli, R.",
-          "Singh, J.",
-          "Zanchettin, M. V."
-        ],
-        "bibcode": "2026NewA..12802610S",
-        "doi": [
-          "10.1016/j.newast.2026.102610",
-          "10.48550/arXiv.2606.30727"
-        ],
-        "identifier": [
-          "2026NewA..12802610S",
-          "10.1016/j.newast.2026.102610",
-          "2026arXiv260630727S",
-          "10.48550/arXiv.2606.30727",
-          "arXiv:2606.30727"
-        ],
-        "page": [
-          "102610"
-        ],
-        "pub": "New Astronomy",
-        "publisher": "Elsevier",
-        "title": [
-          "A new era for dual AGN science with SHARP"
-        ],
-        "volume": "128",
-        "year": "2026"
-      },
-      {
-        "author": [
-          "Kiviaho, Wilma",
-          "Kervella, Pierre",
-          "Juvela, Mika",
-          "Gallenne, Alexandre",
-          "Nardetto, Nicolas",
-          "Babusiaux, Carine",
-          "Lallement, Rosine",
-          "Hocdé, Vincent",
-          "Bras, Garance",
-          "Evans, Nancy Remage",
-          "Mérand, Antoine",
-          "Pietrzyński, Grzegorz",
-          "Hajdu, Gergely",
-          "Netzel, Henryka",
-          "Salinas, Ricardo",
-          "Pilecki, Bogumił",
-          "Gałan, Cezary",
-          "Arenou, Frédéric",
-          "Bailleul, Manon",
-          "Sivkova, Katia",
-          "González-Vargas, Daniela",
-          "Breuval, Louise",
-          "Rathour, Rajeev Singh",
-          "Apostolova, Brankica"
-        ],
-        "bibcode": "2026A&A...715A.181K",
-        "doi": [
-          "10.1051/0004-6361/202661702",
-          "10.48550/arXiv.2609.28406"
-        ],
-        "identifier": [
-          "10.1051/0004-6361/202661702",
-          "10.48550/arXiv.2609.28406",
-          "2026A&A...715A.181K",
-          "2026arXiv260928406K",
-          "arXiv:2609.28406"
-        ],
-        "page": [
-          "A181"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "publisher": "EDP",
-        "title": [
-          "Interstellar extinction of classical Cepheids from neighboring stars: I. Methodology and application to 16 Galactic Cepheids"
-        ],
-        "volume": "715",
-        "year": "2026"
-      },
-      {
-        "author": [
-          "Olivares, V.",
-          "O'Sullivan, E.",
-          "Temi, P.",
-          "Suárez, S.",
-          "Kolokythas, K.",
-          "Gaspari, M.",
-          "Ubertosi, F.",
-          "Aravena, M.",
-          "Combes, F.",
-          "Su, Y.",
-          "Salomé, P.",
-          "Treister, E.",
-          "Gitti, M.",
-          "Brighenti, F.",
-          "Gendron-Marsolais, M.-L."
-        ],
-        "bibcode": "2026A&A...715A.452O",
-        "doi": [
-          "10.1051/0004-6361/202660786",
-          "10.48550/arXiv.2610.27169"
-        ],
-        "identifier": [
-          "arXiv:2610.27169",
-          "2026arXiv261027169O",
-          "10.1051/0004-6361/202660786",
-          "2026A&A...715A.452O",
-          "10.48550/arXiv.2610.27169"
-        ],
-        "page": [
-          "A452"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "publisher": "EDP",
-        "title": [
-          "A MUSE study of stellar and ionized-gas kinematics in central group galaxies"
-        ],
-        "volume": "715",
-        "year": "2026"
-      },
-      {
-        "author": [
-          "Peca, Alessandro",
-          "Koss, Michael J.",
-          "Serafinelli, Roberto",
-          "Urry, C. Megan",
-          "Ricci, Claudio",
-          "Fukumura, Keigo",
-          "Gaspari, Massimo",
-          "Kammoun, Elias",
-          "Tortosa, Alessia",
-          "Cerini, Giulia",
-          "Boorman, Peter G.",
-          "Mushotzky, Richard",
-          "D'Amato, Quirino"
-        ],
-        "bibcode": "2026ApJ..1011...25P",
-        "doi": [
-          "10.3847/1538-4357/aea573",
-          "10.48550/arXiv.2609.03019"
-        ],
-        "identifier": [
-          "2026ApJ..1011...25P",
-          "10.3847/1538-4357/aea573",
-          "2026arXiv260903019P",
-          "10.48550/arXiv.2609.03019",
-          "arXiv:2609.03019"
-        ],
-        "page": [
-          "25"
-        ],
-        "pub": "The Astrophysical Journal",
-        "publisher": "IOP",
-        "title": [
-          "Multiepoch Detection of an Ultrafast Inflow in ESP 39607: Evidence for an Accretion Cascade"
-        ],
-        "volume": "1011",
-        "year": "2026"
-      },
-      {
-        "author": [
-          "Liao, Cheng-Lin",
-          "Boogaard, Leindert A.",
-          "Hodge, Jacqueline A.",
-          "Li, J.",
-          "da Cunha, E.",
-          "Sharda, P.",
-          "Battisti, A.",
-          "Lagos, C.",
-          "Kaasinen, M.",
-          "Smail, I.",
-          "Aravena, M.",
-          "Bauer, F. E.",
-          "Cochrane, R. K.",
-          "Colina, L.",
-          "Cox, P.",
-          "Decarli, R.",
-          "Díaz-Santos, T.",
-          "Aranda, R. Fernández",
-          "Geesink, N. N.",
-          "Inami, H.",
-          "Magnelli, B.",
-          "Melinder, J.",
-          "Neeleman, M.",
-          "Östlin, G.",
-          "Popping, G.",
-          "Riechers, D. A.",
-          "Shivaei, I.",
-          "van der Werf, P.",
-          "Walter, F.",
-          "Weiss, A."
-        ],
-        "bibcode": "2026MNRAS.552g1732L",
-        "doi": [
-          "10.1093/mnras/stag1732",
-          "10.48550/arXiv.2609.12059"
-        ],
-        "identifier": [
-          "10.1093/mnras/stag1732",
-          "10.48550/arXiv.2609.12059",
-          "arXiv:2609.12059",
-          "2026MNRAS.552g1732L",
-          "2026MNRAS.tmp.1617L",
-          "2026arXiv260912059L"
-        ],
-        "page": [
-          "stag1732"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "publisher": "OUP",
-        "title": [
-          "Resolved SED modelling with JWST and ALMA: the role of stellar mass surface density in regulating star formation in cosmic noon galaxies"
-        ],
-        "volume": "552",
-        "year": "2026"
-      },
-      {
-        "author": [
-          "Zhao, Guoying",
-          "Cao, Duo-Le",
-          "Shen, Rong-Feng",
-          "Sun, Hui",
-          "Jin, Chi-Chuan",
-          "Yuan, Wei-Min",
-          "Wang, Chen-Wei",
-          "Xiong, Shao-Lin",
-          "Svinkin, Dmitry",
-          "Xu, Dong",
-          "Jiang, Shuai-Qing",
-          "Jonker, Peter G.",
-          "Wang, Yun",
-          "Zhou, Hao",
-          "Zhou, Chang",
-          "Chen, Xinlei",
-          "Chatterjee, Kaushik",
-          "Wu, Xue-Feng",
-          "Wang, Xiao-Feng",
-          "Chen, Chun",
-          "Liu, Yuan",
-          "Levan, Andrew J.",
-          "Chacon Chavez, Jennifer Alexandra",
-          "Quirola-Vásquez, Jonathan",
-          "Bauer, Franz E.",
-          "Martin-Carrillo, Antonio",
-          "Corcoran, Gregory",
-          "Malesani, Daniele B.",
-          "Frederiks, Dmitry",
-          "Ridnaia, Anna",
-          "Lysenko, Alexandra L.",
-          "Ulanov, Mikhail",
-          "Tsvetkova, Anastasia"
-        ],
-        "bibcode": "2026A&A...715A.230Z",
-        "doi": [
-          "10.1051/0004-6361/202660325",
-          "10.48550/arXiv.2604.21624"
-        ],
-        "identifier": [
-          "10.1051/0004-6361/202660325",
-          "10.48550/arXiv.2604.21624",
-          "2026arXiv260421624Z",
-          "2026A&A...715A.230Z",
-          "arXiv:2604.21624"
-        ],
-        "page": [
-          "A230"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "publisher": "EDP",
-        "title": [
-          "Multiwavelength study of EP250416a/GRB 250416C: An optically dark, long GRB with a late jet break"
         ],
         "volume": "715",
         "year": "2026"
@@ -900,40 +859,136 @@
       },
       {
         "author": [
-          "Anugu, Narsireddy",
-          "Monnier, John D.",
-          "Mérand, Antoine",
-          "Flores, Becky",
-          "Gallenne, Alexandre",
-          "Gies, Douglas R.",
-          "Gutierrez, Mayra",
-          "Klement, Robert",
-          "Kraus, Stefan",
-          "Rajagopal, Jayadev",
-          "Roettenbacher, Rachael M.",
-          "Schaefer, Gail H."
+          "Olivares, V.",
+          "O'Sullivan, E.",
+          "Temi, P.",
+          "Suárez, S.",
+          "Kolokythas, K.",
+          "Gaspari, M.",
+          "Ubertosi, F.",
+          "Aravena, M.",
+          "Combes, F.",
+          "Su, Y.",
+          "Salomé, P.",
+          "Treister, E.",
+          "Gitti, M.",
+          "Brighenti, F.",
+          "Gendron-Marsolais, M.-L."
         ],
-        "bibcode": "2026AJ....172..214A",
+        "bibcode": "2026A&A...715A.452O",
         "doi": [
-          "10.3847/1538-3881/ae9878",
-          "10.48550/arXiv.2607.24956"
+          "10.1051/0004-6361/202660786",
+          "10.48550/arXiv.2610.27169"
         ],
         "identifier": [
-          "10.48550/arXiv.2607.24956",
-          "2026arXiv260724956A",
-          "2026AJ....172..214A",
-          "arXiv:2607.24956",
-          "10.3847/1538-3881/ae9878"
+          "arXiv:2610.27169",
+          "2026arXiv261027169O",
+          "10.1051/0004-6361/202660786",
+          "2026A&A...715A.452O",
+          "10.48550/arXiv.2610.27169"
         ],
         "page": [
-          "214"
+          "A452"
         ],
-        "pub": "The Astronomical Journal",
-        "publisher": "IOP",
+        "pub": "Astronomy and Astrophysics",
+        "publisher": "EDP",
         "title": [
-          "Empirical H- and K-band Limb Darkening for 31 CHARA Stars: A Near-infrared Benchmark for Stellar-Atmosphere Models"
+          "A MUSE study of stellar and ionized-gas kinematics in central group galaxies"
         ],
-        "volume": "172",
+        "volume": "715",
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Quirola-Vásquez, J.",
+          "Jonker, P. G.",
+          "Levan, A.",
+          "Malesani, D. B.",
+          "Bauer, F. E.",
+          "Martin-Carrillo, A.",
+          "Corcoran, G.",
+          "Mata Sánchez, D.",
+          "Eyles-Ferris, R. A. J.",
+          "Carotenuto, F.",
+          "Ravasio, M.",
+          "Sánchez-Sierras, J.",
+          "Bright, J.",
+          "Chacón, J. A.",
+          "Cotter, L.",
+          "Cowie, F. J.",
+          "Sarin, N.",
+          "Torres, M. A. P.",
+          "van Dalen, J. N. D.",
+          "van Hoof, A. P. C.",
+          "D'Elia, V.",
+          "Jakobsson, P.",
+          "Habeeb, N.",
+          "Kobayashi, S.",
+          "Saccardi, A.",
+          "De Pasquale, M.",
+          "Xu, D.",
+          "Cheng, Y. H.",
+          "Liang, R. D.",
+          "Sun, H.",
+          "Wang, Y.",
+          "Yuan, W.",
+          "Zhang, W. D."
+        ],
+        "bibcode": "2026A&A...714A.294Q",
+        "doi": [
+          "10.1051/0004-6361/202660911",
+          "10.48550/arXiv.2607.08090"
+        ],
+        "identifier": [
+          "10.1051/0004-6361/202660911",
+          "2026A&A...714A.294Q",
+          "2026arXiv260708090Q",
+          "10.48550/arXiv.2607.08090",
+          "arXiv:2607.08090"
+        ],
+        "page": [
+          "A294"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "publisher": "EDP",
+        "title": [
+          "Multiwavelength constraints on the transient EP250905a"
+        ],
+        "volume": "714",
+        "year": "2026"
+      },
+      {
+        "author": [
+          "Luminari, Alfredo",
+          "Nicastro, Fabrizio",
+          "Serafinelli, Roberto",
+          "Middei, Riccardo",
+          "Krongold, Yair",
+          "Kammoun, Elias",
+          "Piro, Luigi",
+          "Diaferia, Francesca"
+        ],
+        "bibcode": "2026A&A...714A.211L",
+        "doi": [
+          "10.1051/0004-6361/202660689",
+          "10.48550/arXiv.2607.20621"
+        ],
+        "identifier": [
+          "2026A&A...714A.211L",
+          "10.48550/arXiv.2607.20621",
+          "10.1051/0004-6361/202660689",
+          "arXiv:2607.20621",
+          "2026arXiv260720621L"
+        ],
+        "page": [
+          "A211"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "publisher": "EDP",
+        "title": [
+          "Time-evolving diagnostic of the ionised absorbers in NGC 4051: II. High-throughput time-resolved spectroscopy"
+        ],
+        "volume": "714",
         "year": "2026"
       },
       {
@@ -996,43 +1051,6 @@
         ],
         "volume": "1010",
         "year": "2026"
-      },
-      {
-        "author": [
-          "Navarrete, Camila",
-          "Rojas-Arriagada, Álvaro",
-          "Piatti, Andrés E.",
-          "Carballo-Bello, Julio A.",
-          "Sbordone, Luca",
-          "Kundu, Richa",
-          "Belokurov, Vasily",
-          "Koposov, Sergey E.",
-          "Vitral, Eduardo",
-          "Boldrini, Pierre",
-          "Palicio, Pedro A."
-        ],
-        "bibcode": "2026A&A...714A..39N",
-        "doi": [
-          "10.1051/0004-6361/202558557",
-          "10.48550/arXiv.2607.23829"
-        ],
-        "identifier": [
-          "2026A&A...714A..39N",
-          "arXiv:2607.23829",
-          "10.48550/arXiv.2607.23829",
-          "2026arXiv260723829N",
-          "10.1051/0004-6361/202558557"
-        ],
-        "page": [
-          "A39"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "publisher": "EDP",
-        "title": [
-          "Neighbors, not kin: Kinematic evidence of tidal tails from NGC 7492 along the Sagittarius stream"
-        ],
-        "volume": "714",
-        "year": "2026"
       }
     ],
     "numFound": 2196,
@@ -1040,10 +1058,10 @@
     "start": 0
   },
   "responseHeader": {
-    "QTime": 438,
+    "QTime": 464,
     "params": {
       "fl": "title,author,year,pub,volume,page,bibcode,identifier,doi,publisher",
-      "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b2809c0-761a02b023c1af0d343b98a7",
+      "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b299239-77395bde04cffa240aa94dee",
       "q": "orcid:0000-0002-8686-8737 OR orcid:0000-0002-3690-105X OR orcid:0000-0001-7853-4094 OR orcid:0000-0003-0006-0188 OR orcid:0000-0002-0149-1302 OR orcid:0000-0001-7568-6412 OR orcid:0000-0001-8931-1152 OR orcid:0000-0003-1200-5071 OR orcid:0000-0002-7711-0537",
       "rows": "20",
       "sort": "date desc",
