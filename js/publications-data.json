@@ -1,6 +1,6 @@
 {
   "access_modality": "api",
-  "allocatedBytes": 51701272,
+  "allocatedBytes": 51653432,
   "filtered": "true",
   "response": {
     "docs": [
@@ -1053,10 +1053,10 @@
     "start": 0
   },
   "responseHeader": {
-    "QTime": 2358,
+    "QTime": 452,
     "params": {
       "fl": "title,author,year,pub,volume,page,bibcode,identifier,doi,publisher",
-      "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b31509a-48f8458753a2eb9d72ed45e4",
+      "internal_logging_params": "X-Amzn-Trace-Id=Root=1-6b32ddfc-0f23bfe8451559f76933c340",
       "q": "orcid:0000-0002-8686-8737 OR orcid:0000-0002-3690-105X OR orcid:0000-0001-7853-4094 OR orcid:0000-0003-0006-0188 OR orcid:0000-0002-0149-1302 OR orcid:0000-0001-7568-6412 OR orcid:0000-0001-8931-1152 OR orcid:0000-0003-1200-5071 OR orcid:0000-0002-7711-0537",
       "rows": "20",
       "sort": "date desc",
